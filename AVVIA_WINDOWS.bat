@@ -7,3 +7,4 @@ if %errorlevel%==0 (
   python server.py
 )
 pause
+
